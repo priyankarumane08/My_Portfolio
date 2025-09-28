@@ -34,7 +34,7 @@ const cards = [
     ),
     link: (
       <a
-        href="https://https://github.com/priyankarumane08"
+        href="https://github.com/priyankarumane08"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-block px-4 py-2 bg-blue-600 text-white font-medium rounded hover:bg-blue-700 transition"

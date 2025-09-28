@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaTwitter, FaInstagram, FaEnvelope, FaWhatsapp } from 'react-icons/fa';
-import ProfilePic from '../assets/skills/priyanka (2).png' // Use your actual image
+import ProfilePic from '../assets/skills/Profile2.png' // Use your actual image
 import HeroText from '../components/Text/HeroText';
 import { Link } from 'react-router-dom';
 
@@ -43,9 +43,9 @@ const Home = () => {
                         <a href="https://www.linkedin.com/in/priyanka-rumane-749032284/" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
                             <FaLinkedin />
                         </a>
-                        <a href="" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
+                        {/* <a href="" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
                             <FaWhatsapp />
-                        </a>
+                        </a> */}
                         <a href="https://www.instagram.com/priyankarumane08//" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
                             <FaInstagram />
                         </a>
@@ -57,7 +57,7 @@ const Home = () => {
                     {/* Buttons */} 
                     <div className="mt-8 flex justify-center md:justify-start gap-4">
                         <a
-                            href="/Portfolio-App/portfolio-app/public/Priyanka_Rumane_FrontEndDeveloper.pdf"
+                            href="/Priyanka_Rumane_FrontEndDeveloper.pdf"
                             download="Resume.pdf"  // File will be downloaded with this name
                             className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
                         >
@@ -74,7 +74,7 @@ const Home = () => {
 
                 <div className="hidden md:inline-flex md:justify-end">
                     <div className="w-40 h-40 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-blue-600 shadow-lg bg-gradient-to-br from-cyan-500 via-blue-600 to-indigo-700
-">
+">                                        
                         <img
                             src={ProfilePic}
                             alt="Profile"

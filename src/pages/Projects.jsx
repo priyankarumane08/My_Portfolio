@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar/Navbar';
-import foods from '../assets/projects/foods.png'
-import movies from '../assets/projects/movies.png'
-import weathers from '../assets/projects/weathers.png'
+import food from '../assets/projects/food.png'
+import movie from '../assets/projects/movie.avif'
+import weatherApp from '../assets/projects/weatherApp.jpg'
 
 // Projects.jsx
 
@@ -15,19 +15,19 @@ const projects = [
     id: 1,
     title: 'Movie Search Application',
     description: 'I have developed a Movie Search Application using HTML, CSS, JavaScript,Typescript,Angular19,TMDb API.',
-    img: movies,
+    img: movie,
   },
   {
     id: 2,
     title: 'Weather Forecast Web Application',
     description: 'I have developed a Weather Forecast Web Application using HTML, CSS, Bootstrap, JavaScript, Angular, OpenWeatherMap API ',
-    img: weathers,
+    img: weatherApp,
   },
   {
     id: 3,
     title: 'Food Recipe App',
-    description: 'I have developed a Food Recipe App using HTML, CSS,Bootstrap, JavaScript, and ReactJs.',
-    img: foods
+    description: 'I have developed Food Recipe App that allows users to search, explore, and save recipes from a wide variety of cuisines using HTML,CSS,Javascript,React.js,TheMealDBAPI',
+    img: food
   },
  
 ];
@@ -69,7 +69,8 @@ export default function Projects() {
                 <img
                   src={project.img}
                   alt={project.title}
-                  className="rounded-t-xl w-full object-contain aspect-square"
+                  className="rounded-t-xl w-full object-cover aspect-square"
+                  // className="rounded-t-xl w-full object-contain"
                 />
               </Link>
               <div className="px-5 py-4">

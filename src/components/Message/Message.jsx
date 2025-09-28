@@ -8,7 +8,7 @@ const Message = () => {
 
                 {/* Form begins */}
                 <form
-                    action="https://formspree.io/f/mgegdbav" // 🔁 Replace with your Formspree ID
+                    action="https://formspree.io/f/mnngjbyw" // 🔁 Replace with your Formspree ID
                     method="POST"
                     className="space-y-6"
                 >

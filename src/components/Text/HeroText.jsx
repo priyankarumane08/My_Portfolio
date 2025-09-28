@@ -12,7 +12,9 @@ const HeroText = () => {
                 <span className="text-blue-500">
                     <Typewriter
                         words={[
-                            'Front End Developer'
+                            'Front End Developer',
+                            'React.js Developer',
+                             'Angular Developer'
                             
                         ]}
                         loop={0} // 0 = infinite loop
@@ -27,7 +29,7 @@ const HeroText = () => {
 
             <p className="text-base md:text-lg leading-relaxed text-gray-600 dark:text-gray-300 mb-4">
                 I’m a passionate developer focused on building efficient, scalable, and user-friendly applications.
-                With a strong foundation in HTML5, CSS3, Bootstrap,Angular,ReactJs.I love bringing ideas to life through code.
+                With a strong foundation in HTML5, CSS3, Bootstrap, Typescript, Javascript, Angular, ReactJs . I love bringing ideas to life through code.
             </p>
         </div>
     );

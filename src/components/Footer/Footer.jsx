@@ -68,14 +68,14 @@ const Footer = () => {
           >
             <Instagram size={20} />
           </a>
-          <a
+          {/* <a
             href="" 
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-blue-600 dark:hover:text-blue-400 transition"
           >
             <FaWhatsapp size={20} />
-          </a>
+          </a> */}
         </div>
       </div>
 

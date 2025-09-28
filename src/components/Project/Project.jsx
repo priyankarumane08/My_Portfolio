@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import movie from '../../assets/projects/movie.avif'
-import weather from '../../assets/projects/weather.png'
+import weatherApp from '../../assets/projects/weatherApp.jpg'
 import food from '../../assets/projects/food.png'
 // import img1 from '../../assets/projects/swiggy.webp';
 // import img2 from '../../assets/projects/portfolio.webp';
@@ -12,7 +12,7 @@ import food from '../../assets/projects/food.png'
 // import todo from '../../assets/projects/todo.webp';
 
 const allProjects = [
-    {
+    {      
         id: 1,
         title: ' Movie Search Application',
         description:
@@ -24,7 +24,6 @@ const allProjects = [
             API: "The Movie Database (TMDB) API",
             Tool: "Angular CLI",
 },
-
 
         image: movie,
         code: 'https://github.com/priyankarumane08',
@@ -42,7 +41,7 @@ const allProjects = [
             API: " OpenWeatherMap API",
             Tool: "Angular CLI"
         },
-        image: weather,
+        image: weatherApp,
         code: 'https://github.com/priyankarumane08',
         // live: 'https://yash-todo-list.netlify.app/',
     },
@@ -52,7 +51,7 @@ const allProjects = [
         description:
             'The Food Recipe App helps users explore, search, and view recipes for different meals. It uses TheMealDB API to fetch recipes, ingredients, cooking instructions, and meal categories.',
         tech: {
-            Frontend: 'React.js',
+            Framework: 'React.js',
             Language: 'JavaScript (JSX)',
             Styling: 'CSS, Bootstrap, Material UI',
             API: 'TheMealDB API',
@@ -116,19 +115,19 @@ export default function Project() {
     if (!project) {
         return <p className="text-center text-red-500 mt-10 text-xl">Project not found</p>;
     }
-
-    return (
+           
+    return (                             
         <motion.div
             className="min-h-screen bg-white dark:bg-gray-950 px-6 py-10 text-black dark:text-white"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-        >
+        >                                                  
             <div className="max-w-6xl mx-auto">
                 <h2 className="text-center font-extrabold text-[24px] sm:text-[32px] 2xl:text-[50px] mb-10 text-blue-600">
                     {project.title}
                 </h2>
-
+                          
                 <div className="flex flex-col lg:flex-row items-center lg:items-start gap-10">
                     {/* Left Side - Image */}
                     <motion.div
@@ -136,7 +135,8 @@ export default function Project() {
                         initial={{ x: -50, opacity: 0 }}
                         animate={{ x: 0, opacity: 1 }}
                         transition={{ delay: 0.3 }}
-                    >
+                    >   
+                                                                    
                         <img
                             src={project.image}
                             alt={project.title}
@@ -155,20 +155,24 @@ export default function Project() {
                             <h3 className="text-xl font-bold">Description:</h3>
                             <p className="text-lg leading-relaxed text-gray-400">{project.description}</p>
                         </div>
-
+                               
                         <div>
                             <h3 className="text-xl font-bold">Technologies Used:</h3>
                             <p className="text-lg leading-relaxed text-gray-400">
-                                <span className="font-bold">Frontend:</span>&nbsp;{project.tech.frontend}
+                                <span className="font-bold">Frontend:</span>&nbsp;{project.tech.Framework}
                             </p>
                             <p className="text-lg leading-relaxed text-gray-400">
-                                <span className="font-bold">Backend:</span>&nbsp;{project.tech.backend}
+                                <span className="font-bold">Language:</span>&nbsp;{project.tech.Language}
                             </p>
                             <p className="text-lg leading-relaxed text-gray-400">
-                                <span className="font-bold">Database:</span>&nbsp;{project.tech.database}
+                                <span className="font-bold">Styling:</span>&nbsp;{project.tech.Styling}
                             </p>
                             <p className="text-lg leading-relaxed text-gray-400">
-                                <span className="font-bold">Server:</span>&nbsp;{project.tech.server}
+                                <span className="font-bold">API:</span>&nbsp;{project.tech.API}
+
+                            </p>
+                            <p className="text-lg leading-relaxed text-gray-400">
+                                <span className="font-bold">Tool:</span>&nbsp;{project.tech.Tool}
                             </p>
                         </div>
 
@@ -195,7 +199,7 @@ export default function Project() {
                         </div>
                     </motion.div>
                 </div>
-            </div>
+           </div>
         </motion.div>
     );
 }

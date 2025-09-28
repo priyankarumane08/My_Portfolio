@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope, FaWhatsapp, FaInstagram } from 'react-icons/fa';
-import ProfilePic from '../assets/skills/Priyanka.png';
+import ProfilePic from '../assets/skills/Profile.png';
 import { Link } from 'react-router-dom';
 
 const Contact = () => {
@@ -13,7 +13,7 @@ const Contact = () => {
           <img
             src={ProfilePic}
             alt="Profile"
-            className="w-full h-[155px] object-contain"
+            className="w-full h-[165px] object-contain"
           />
         </div>
 
@@ -29,9 +29,9 @@ const Contact = () => {
           <a href="https://www.linkedin.com/in/priyanka-rumane-749032284/" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
             <FaLinkedin />
           </a>
-          <a href="" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
+          {/* <a href="" target="_blank" rel="noopener noreferrer" className="hover:text-gray-700 dark:hover:text-white transition">
             <FaWhatsapp />
-          </a>
+          </a> */}
           <a href="mailto:priyankarumane86@gmail.com" className="hover:text-gray-700 dark:hover:text-white transition">
             <FaEnvelope />
           </a>
